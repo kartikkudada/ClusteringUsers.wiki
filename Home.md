@@ -3,6 +3,7 @@ Created clusters of users based on similar choice of artists they listen for . T
 
 Data : There are two dataset used 
 A) user Clicksteam data 
-[userID ,timestamp,songID,date]
+[userID ,timestamp,songID,date] "\n"
+
 B) songmetaData
   [songID,artistId]
