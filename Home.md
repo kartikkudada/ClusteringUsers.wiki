@@ -13,5 +13,7 @@ step 1 : Read the data from S3 bucket using accesskey and screteKey (if program 
 
 Step 2. Data created by step 1 is used in ALS(Alternating Least Squares) algorithm is to train data.
 
+Step 3. Apply KMeans algorithm to custering users based their favorite artists. Based on this this clustering notification list if prepared for each artist. So that notification can be sent out to users as and when any song of favorite artist is launched .    
+
 Reference :
 https://spark.apache.org/docs/2.2.0/mllib-collaborative-filtering.html
